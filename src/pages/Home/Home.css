@@ -1,14 +1,11 @@
-
 /* =========================================================
    HOME — CUORE
-   Basado en el diseño de referencia de Kombai
 ========================================================= */
 
 .hm {
   --brand: #cc0102;
   --brand-hover: #a60102;
   --text: #262626;
-  --muted: #595959;
   --surface: #f5f3f3;
   --line: #d9d6d6;
   --wa: #15803d;
@@ -63,14 +60,14 @@
 
 .hm-p {
   margin: 0;
-  color: var(--muted);
+  color: var(--color-muted);
   font-size: 16px;
   line-height: 1.62;
 }
 
 .hm-meta {
   display: block;
-  color: var(--muted);
+  color: var(--color-muted);
   font-size: 13px;
   line-height: 1.5;
 }
